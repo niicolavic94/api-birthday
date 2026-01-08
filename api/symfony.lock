@@ -126,5 +126,8 @@
             "./config/packages/security.yaml",
             "./config/routes/security.yaml"
         ]
+    },
+    "web-token/jwt-framework": {
+        "version": "4.1.3"
     }
 }
